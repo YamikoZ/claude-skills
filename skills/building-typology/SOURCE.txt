@@ -1,0 +1,3 @@
+Source: https://github.com/Amanbh997/Skills-Architects
+Commit: 30a0845dddcaebd765fc396059573d02e99c5b63
+Installed: 2026-12-22 (text files only)

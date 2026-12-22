@@ -1,0 +1,3 @@
+Source: https://github.com/Abhinavbwj/Urban-Design-Skills-Claude
+Commit: 666327bf1606b4a2b407e342d5fcc325629bb883
+Installed: 2026-12-22 (text files only)
