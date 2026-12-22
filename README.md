@@ -1,6 +1,10 @@
-# Claude Skills ของ YamikoZ
+# รวม Claude Skills จากผู้สร้างหลายคน
 
-รวมสกิลของ Claude ที่สะสมไว้ ไฟล์จริง 53 ตัว และรายชื่อสกิลที่มากับ Claude อีก 30 ตัว
+> **คลังนี้เป็นแค่ที่รวบรวม ไม่ใช่ผลงานของเจ้าของคลัง** สกิลทุกตัวเป็นของผู้สร้างเดิม ดูชื่อผู้สร้างได้ในช่อง "ที่มา" ของแต่ละตัว
+>
+> This is only a collection. Every skill belongs to its original author, credited in the tables below.
+
+รวมสกิลสำหรับ Claude จากหลายแหล่ง ไฟล์จริง 53 ตัว และรายชื่อสกิลที่มากับ Claude อีก 30 ตัว
 
 ## ติดตั้ง
 
